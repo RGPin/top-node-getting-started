@@ -1,0 +1,23 @@
+{
+  "name": "top-node-getting-started",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/RGPin/top-node-getting-started#readme",
+  "bugs": {
+    "url": "https://github.com/RGPin/top-node-getting-started/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RGPin/top-node-getting-started.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "node --run start -- --watch"
+    
+  }
+}
