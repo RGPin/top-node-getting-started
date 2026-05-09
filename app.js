@@ -2,7 +2,7 @@
 
 import http from "node:http";
 import fs from "node:fs";
-import test from "node:test";
+import EventEmitter from "node:events";
 // const server = http.createServer((req, res) => {
 //   res.writeHead(200, { "Content-type": "application/json" });
 //   res.end(
@@ -15,6 +15,17 @@ import test from "node:test";
 // server.listen(8000);
 
 const server = http.createServer();
+const eventEmitter = new EventEmitter();
+
+eventEmitter.on("start", () => {
+  console.log("started");
+});
+
+eventEmitter.emit("start");
+
+// setInterval(() => {
+//   console.log("logging");
+// }, 1000);
 
 // fs.readFile("./test.txt", "utf-8", (err, data) => {
 //   if (err) {
